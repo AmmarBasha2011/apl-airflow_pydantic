@@ -1,0 +1,20 @@
+{
+  "name": "airflow_pydantic",
+  "package": "airflow-pydantic",
+  "version": "1.0.0",
+  "title": "مكتبة airflow_pydantic للغة APL",
+  "description": "مكتبة airflow_pydantic للغة APL. كلمات عربية للغة APL تلف حزمة airflow_pydantic.",
+  "entry": "airflow_pydantic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "airflow-pydantic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "airflow_pydantic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-airflow_pydantic"
+}
